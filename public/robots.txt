@@ -1,3 +1,19 @@
-# https://www.robotstxt.org/robotstxt.html
+# منصة البحث عن الشقق والغرف - ملف robots.txt
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /admin
+Disallow: /private
+Disallow: /user-management
+Disallow: /reports
+
+# تحسين الزحف للصفحات المهمة
+Crawl-delay: 1
+Request-rate: 30/60
+
+# خريطة الموقع
+Sitemap: https://yoursite.com/sitemap.xml
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+

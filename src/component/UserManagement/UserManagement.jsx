@@ -2816,7 +2816,6 @@ const UserDetailsPage = ({ user, onBack, onAction }) => {
 
   return (
     <div>
-      {/* ===== TITLE + ACTION BUTTONS ===== */}
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "16px", marginBottom: "20px" }}>
         <div>
           <button onClick={onBack} style={{ display: "flex", alignItems: "center", gap: "6px", padding: "0", marginBottom: "10px", background: "none", border: "none", cursor: "pointer", color: "#1e3a8a", fontWeight: 500, fontSize: "13px" }}>
@@ -3101,7 +3100,7 @@ const UserDetailsPage = ({ user, onBack, onAction }) => {
                           )}
                         </div>
                         <button style={{ width: "100%", padding: "8px", background: "#1e3a8a", color: "#fff", border: "none", borderRadius: "8px", cursor: "pointer", fontWeight: 600, fontSize: "13px" }}>
-                          View Details
+                          done
                         </button>
                       </div>
                     </div>

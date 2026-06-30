@@ -57,8 +57,8 @@ export default function ForgetPassword() {
         },
         validationSchema: Yup.object({
             Email: Yup.string()
-                .email("البريد الإلكتروني غير صحيح")
-                .required("البريد الإلكتروني مطلوب"),
+                .email("Invalid email address")
+                .required("Email is required"),
         }),
       onSubmit: async (values) => {
     setIsLoading(true);
@@ -73,7 +73,7 @@ export default function ForgetPassword() {
      
         if (response.status === 200 || response.data.status === "Success") {
             console.log("Response from server:", response);
-            setMessage({ text: "تم إرسال الكود بنجاح! افحص بريدك الإلكتروني", type: "success" });
+            setMessage({ text: "Code sent successfully! Check your email inbox", type: "success" });
             
         
             setTimeout(() => {
@@ -84,7 +84,7 @@ export default function ForgetPassword() {
         }
     } catch (error) {
        
-        const errorMsg = error.response?.data?.message || "حدث خطأ في الإرسال، تأكد من البريد";
+        const errorMsg = error.response?.data?.message || "An error occurred while sending. Please check your email and try again";
         setMessage({ text: errorMsg, type: "danger" });
     } finally {
         setIsLoading(false);
